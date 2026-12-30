@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.log
+/data/sqldata/
+/checkpoints/
+/eval/results/
+/eval/evaluation_results/
+/eval/test_suite_sql_eval/test_suite_database/
+/eval/test_suite_sql_eval/tmp/
+/rot-feedback-service/target/
+outputs/
+wandb/
+.env
